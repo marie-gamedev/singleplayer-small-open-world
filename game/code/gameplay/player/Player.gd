@@ -157,11 +157,11 @@ func _npc_entered_player_vicinity(npc):
 func _npc_left_player_vicinity():
 	npc_in_talkable_range = null
 
-func _on_dialogue_started(resource: DialogueResource):
+func _on_dialogue_started(_resource: DialogueResource):
 	is_dialogue_active = true
 	_toggle_player_inputs()
 
-func _on_dialogue_ended(resource: DialogueResource):
+func _on_dialogue_ended(_resource: DialogueResource):
 	is_dialogue_active = false
 	_toggle_player_inputs()
 

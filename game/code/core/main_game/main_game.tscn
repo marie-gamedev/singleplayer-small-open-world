@@ -7,6 +7,7 @@
 [node name="MainGame" type="Node" unique_id=507016725 groups=["main_game"]]
 process_mode = 3
 script = ExtResource("1_qt7ve")
+level = "uid://cj8rtfmntgac0"
 
 [node name="Systems" type="Node" parent="." unique_id=1500864984]
 

@@ -1,0 +1,46 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://blqjoyha6djx6"]
+
+[ext_resource type="Shader" uid="uid://cekuxppkvycey" path="res://code/shaders/ea_water/Shaders/EA_CoolWater.gdshader" id="1_1gt5l"]
+[ext_resource type="Texture2D" uid="uid://byd17awl1gpfy" path="res://code/shaders/ea_water/Textures/EA_Foam_Voronoi.tres" id="2_3qbsf"]
+[ext_resource type="Texture2D" uid="uid://sarajcytxpgx" path="res://code/shaders/ea_water/Textures/EA_Water_Normal.tres" id="3_chqen"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_1gt5l")
+shader_parameter/shallow_color = Color(0.9069354, 1.624159, 1.5997082, 0.4392157)
+shader_parameter/deep_color = Color(0.07058824, 0.3019608, 0.3647059, 0.6784314)
+shader_parameter/water_depth = 3.0
+shader_parameter/color_bands = 3
+shader_parameter/shore_glow_color = Color(0.906, 0.982, 1, 1)
+shader_parameter/shore_glow_width = 0.15
+shader_parameter/specular_color = Color(1, 1, 1, 1)
+shader_parameter/specular_size = 20.0
+shader_parameter/specular_softness = 0.05
+shader_parameter/specular_hardness = 0.85
+shader_parameter/specular_intensity = 0.4
+shader_parameter/fresnel_power = 1.2
+shader_parameter/refraction_strength = 0.03
+shader_parameter/foam_style = 0
+shader_parameter/foam_color = Color(0.96, 1, 0.95, 1)
+shader_parameter/foam_texture = ExtResource("2_3qbsf")
+shader_parameter/foam_tiling = 0.01200000057
+shader_parameter/foam_cutoff = 0.00400000019
+shader_parameter/foam_depth = 0.146000006935
+shader_parameter/foam_speed = 0.5350000254125
+shader_parameter/foam_edge_break = 0.75600003591
+shader_parameter/shore_edge_break = 0.2250000106875
+shader_parameter/foam_hardness = 0.8
+shader_parameter/foam_overlay = 1.0
+shader_parameter/caustics_tint = Color(0.85, 1, 0.9, 1)
+shader_parameter/caustics_strength = 0.1090000051775
+shader_parameter/caustics_scale = 0.0
+shader_parameter/caustics_speed = 1.20000004768372
+shader_parameter/chromatic_aberration = true
+shader_parameter/sparkle_boost = 0.58400002774
+shader_parameter/sparkle_density = 1.1270000535325
+shader_parameter/sparkle_size = 0.0490000023275
+shader_parameter/normal_map = ExtResource("3_chqen")
+shader_parameter/normal_tiling = 0.05
+shader_parameter/normal_strength = 1.0
+shader_parameter/wave_speed = 0.03
+shader_parameter/wave_height = 0.05

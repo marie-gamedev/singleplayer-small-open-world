@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c1f3fas2mynt0" path="res://code/ui/debug_hud.gd" id="1_u477o"]
 [ext_resource type="Theme" uid="uid://cb8a4y5si5mil" path="res://code/ui/themes/debug.tres" id="2_mobmu"]
+[ext_resource type="PackedScene" uid="uid://cggqb75a8w8r" path="res://addons/debug_menu/debug_menu.tscn" id="3_d2h8c"]
 
 [node name="DebugHud" type="Control" unique_id=1249197591]
 layout_mode = 3
@@ -30,3 +31,5 @@ theme = ExtResource("2_mobmu")
 text = "item1, amount
 item2, amount
 ..."
+
+[node name="CanvasLayer" parent="." unique_id=831012198 instance=ExtResource("3_d2h8c")]
